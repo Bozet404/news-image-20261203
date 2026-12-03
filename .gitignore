@@ -1,5 +1,1 @@
-node_modules/
-*.log
-preview.png
-entry.png
-.DS_Store
+out/
